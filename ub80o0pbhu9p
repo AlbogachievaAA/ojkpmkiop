@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивные карточки товаров</title>
+    <style>
+        .konteyner {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .product-info h3 {
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+        .product-info p {
+            font-size: 0.9rem;
+            color: #666;
+            margin: 0;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #e74c3c;
+        }
+
+        button {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .product-card {
+                width: 48%;
+                padding: 15px;
+                flex-direction: row;
+                align-items: flex-start;
+            }
+
+            .product-card img {
+                width: 120px;
+                height: 120px;
+                margin-right: 15px;
+            }
+
+            .product-info {
+                flex: 1;
+                margin-top: 0;
+            }
+
+            .product-info h3 {
+                font-size: 1rem;
+            }
+
+            .product-info p {
+                font-size: 0.85rem;
+            }
+
+            .price {
+                font-size: 1rem;
+            }
+
+            button {
+                font-size: 0.85rem;
+                padding: 6px 10px;
+                width: auto;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .product-card {
+                width: 32%;
+                padding: 20px;
+                flex-direction: column;
+            }
+
+            .product-card img {
+                width: 100%;
+                height: 180px;
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+
+            .product-info h3 {
+                font-size: 1.2rem;
+            }
+
+            .product-info p {
+                font-size: 1rem;
+            }
+
+            .price {
+                font-size: 1.3rem;
+            }
+
+            button {
+                font-size: 1rem;
+                padding: 10px 15px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="konteyner">
+        <div class="product-card">
+            <img src="" alt="Товар">
+            <div class="product-info">
+                <h3>товар</h3>
+                <p>хороший товар</p>
+                <div class="price">10 руб.</div>
+                <button>В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="" alt="Товар">
+            <div class="product-info">
+                <h3>мышка</h3>
+                <p>в подарок отдам</p>
+                <div class="price">1 руб.</div>
+                <button>В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="" alt="Товар">
+            <div class="product-info">
+                <h3>клавиатура</h3>
+                <p>мощь</p>
+                <div class="price">99 руб.</div>
+                <button>В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="" alt="Товар">
+            <div class="product-info">
+                <h3>телефон</h3>
+                <p>на 1 теребайт памяти </p>
+                <div class="price">24505 руб.</div>
+                <button>В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="" alt="Товар">
+            <div class="product-info">
+                <h3>ноутбук</h3>
+                <p>отвечаю самый дешевый и мощный</p>
+                <div class="price">10547 руб.</div>
+                <button>В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="" alt="Товар">
+            <div class="product-info">
+                <h3>компьютер</h3>
+                <p>самый лучший компьютер</p>
+                <div class="price">10000 руб.</div>
+                <button>В корзину</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>// Hello World
